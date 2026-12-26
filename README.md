@@ -12,7 +12,7 @@ Hey, I’m **Matt Steele**. I work with models at **OpenAI** in San Francisco.
 
 ## From the pool to the App Store
 
-When I was at Georgia Tech for my CS Degree, I started filming myself building apps. Those [SteeleCodes videos](https://www.instagram.com/steelecodes/) reached over a million accounts on Instagram, and opened up a lot of interesting doors!
+When I was at Georgia Tech for my CS Degree, I started filming myself building apps. Those [SteeleCodes videos](https://www.instagram.com/steelecodes/) reached over a million accounts on Instagram, and opened up a lot of interesting doors! After I stopped swimming in 2023, I started an app studio and produced numerous hit iPhone apps, collaborating with a lot of really capable people!
 
 - **[Catchr](https://create-x.gatech.edu/news/2026/01/georgia-tech-students-fishing-app-catchr-becomes-global-hit-acquisition)** identified fish from photos and let friends compare catches. Four and a half months and 175,000 downloads later, I sold it.
 - **[HairMatch](https://www.hypepotamus.com/hairmatch-ai-haircare-app/)** recommended products from a photo of your curls. Alycea Adams and I took it to the Microsoft Imagine Cup world finals.
